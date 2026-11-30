@@ -1164,6 +1164,28 @@ leavethebbqathome.co.uk # Meta Business Support homoglyph phishing via SES (2x)
 viim.com # unsolicited "XO parts factory" spam (malformed Message-ID)
 support@glcshipping\.com # compromised mailbox sending NEW MAWB.zip->.jse malware (10x)
 admin---@crudenetpartners\.com # compromised mailbox sending SKMB November 2026.zip->.js malware (8x)
+jiuyishengtai.com # JP electric bill phishing (13x)
+jinzebxg.com # JP electric bill phishing (10x)
+khigmg.com # JP electric bill phishing (8x)
+ldnhsu.com # JP electric bill phishing (8x)
+hzquanli.com # JP electric bill phishing (7x)
+jsailite.com # JP electric bill phishing (7x)
+lyd5656.com # JP electric bill phishing (5x)
+jbgyuj.com # JP electric bill phishing (4x)
+qdhqsd.com # JP tax/payment phishing
+gjvynkw.cn # JP billing phishing
+omegafab-com.my # lookalike domain sending .7z->.bat malware (46x)
+geebemmotors.com # unsolicited fake PO/RFQ spam (43x)
+zeroxshipping.com # unsolicited shipping spam (14x)
+rocitalia.cam # fake HR annual leave compliance phishing (9x)
+kaafphoto.ir # advance-fee scam (8x)
+jonmarier.com # renamed-ZIP .gz->.vbs malware (7x)
+mingwangdao.com # fake ADNOC RFQ phishing (4x)
+afesmworg.my # lookalike domain sending .rar->.JS malware (3x)
+yndqhr.com # IBKR Support phishing (2x)
+eleyinafe.com # fake HSBC Payment Advice .rar->.vbs malware
+bloodwell.ink # Chinese password-at-risk phishing (H=6.5)
+admin@sbassociates\.org # compromised mailbox sending WeTranfer phishing (workers.dev)
 ryadtech\.com\.my
 speed-network\.hk
 webhostbox\.net

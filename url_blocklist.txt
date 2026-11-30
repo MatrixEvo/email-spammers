@@ -53,3 +53,8 @@ enterrry-dphru9v6ov3t\.edgeone\.dev # Password Expiry credential phishing landin
 security-server-stat-8oy5\.bolt\.host # Urgent Quotation credential phishing landing (2x)
 globalitsolutionbd\.com # Account Termination credential phishing landing
 guadalupejrhey\.click # Backscatter spam landing (2x)
+uploads\.appshare-store\.workers\.dev # WeTranfer phishing landing (sbassociates.org)
+devorainvites\.cc # Credential phishing landing (#rcpt fragment)
+webmailsecured\.meydla\.com # Webmail credential phishing landing (#rcpt fragment)
+secure-login\.screeniop\.store # Credential phishing landing (#rcpt fragment)
+ily1rg-x8ki-letl-twmt\.n7\.xano\.io # Credential phishing landing (#rcpt fragment)
