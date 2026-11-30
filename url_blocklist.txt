@@ -62,3 +62,5 @@ xkj8-mxjy-iglk\.n7e\.xano\.io # GCS/Xano Email reconfirmation phishing landing (
 t\.co/djWkW9sYbd # DocuSign phishing redirect (sharefile-*@edocs.com, 176.224.48.143)
 vsbet-vn\.net # cPanel phishing landing inside monday.com JWT redirect (ph-million88.com, 41x)
 llpregister\.in/wpadminin # Credential phishing landing inside google.com/url redirect (hacbl.org)
+spc-sec-dcp35nv\.vercel\.app # Service Desk password expiry phishing landing
+share\.google/ZF5niUaWmb4b76MTF # Booking.com allergy malware/phishing link

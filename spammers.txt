@@ -142,7 +142,6 @@ aljasargroup.com
 alliancemetro.com
 am.amtechwebresources.com
 amazingsafes.com
-ana.co.jp
 anizh.ir
 apexmasteryacademy.com
 apextechit.net
@@ -1223,3 +1222,23 @@ shs@saab-cn\.com # Compromised mailbox sending PO-28448.zip -> .JS malware
 hr@bgd\.allportcargoservices\.com # Compromised mailbox sending PRE-ALERT .zip -> .JS malware
 cheng@hrbjindun\.com # Compromised mailbox sending .txz -> .js malware
 lesehologistics\.co\.ls # Advance-fee scam (Reply-To eric.brain0011@gmail.com)
+wiselinlkogistics\.com # Archive script dropper malware
+risenenergy\.autos # Korean payroll credential phishing
+dunjiayu\.com # JP MyNumber phishing
+fsxmmc\.com # JP MyNumber phishing
+aychyw\.com # JP MyNumber phishing
+atccbio\.com # JP MyNumber phishing
+gzdskj\.com # JP MyNumber phishing
+gongpala\.com # JP MyNumber phishing
+ewliv\.com # Chinese Fa-Piao WeChat spam
+junebrook\.info # Fake PO phishing
+durhamhotels\.biz # Fake HR appraisal phishing
+popularfluting\.com # Chinese B2B cold-outreach burner (Reply-To ferretrade.com)
+tradevexaexpress\.com # Chinese B2B cold-outreach burner (Reply-To jiahaoxin.com)
+hostpura\.com # MailWizz training blast spam
+hmil\.net # Advance-fee 419 scam
+singhmotorcycleclubcanada\.ca # Forged FedEx malware
+theeasygeneratorportal\.com # Cold-outreach spam
+ubsinvesments\.com # Fake private investment spam
+meyerlin\.hernandez@minpal\.gob\.ve # Compromised mailbox sending Booking.com allergy phish
+mpadrino@mppt\.gob\.ve # Compromised mailbox sending Booking.com allergy phish
