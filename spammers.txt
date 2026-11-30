@@ -1222,3 +1222,4 @@ aurelissphere\.com # Malformed container spam
 shs@saab-cn\.com # Compromised mailbox sending PO-28448.zip -> .JS malware
 hr@bgd\.allportcargoservices\.com # Compromised mailbox sending PRE-ALERT .zip -> .JS malware
 cheng@hrbjindun\.com # Compromised mailbox sending .txz -> .js malware
+lesehologistics\.co\.ls # Advance-fee scam (Reply-To eric.brain0011@gmail.com)
