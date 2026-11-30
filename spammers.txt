@@ -1,6 +1,6 @@
 # Blocked spammer domains and email addresses (ERE regex, case-insensitive)
 # Format: one domain (auto-matches main domain + all subdomains) or full email regex per line; '#' comments supported
-akfsktj.cn
+.*\.akfsktj.cn
 interactivebrokers@.*
 jinjiabao.net
 nextpathtechnologies.info
@@ -14,11 +14,8 @@ appzenvo.co.in
 viazohocrm.com
 acrel-electric.com
 jujutop.com
-pmsdevelopers.com
-freguesiadeabiul.pt
 xglabs.com.my
 zsszubin.pl
-julwai.com
 clggc.com
 cmsvmqxmy.com
 datapaqtechnologies.com
@@ -27,7 +24,6 @@ hytcrimpingmachine.com
 tlbdkj.com
 tjsnq.com
 airship.ee
-otclink.my
 shyxfdc.com
 sinobestech.com.hk
 pikespeakortho.com
@@ -1171,3 +1167,4 @@ admin---@crudenetpartners\.com # compromised mailbox sending SKMB November 2026.
 ryadtech\.com\.my
 speed-network\.hk
 webhostbox\.net
+qhzhusu\.com
