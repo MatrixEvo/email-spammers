@@ -1199,3 +1199,4 @@ enapixel.org
 networksolutions.com
 intopanel.com
 caravelpay.app
+alex@vuelaenvalle\.com # Compromised mailbox sending Malay Payroll/DocuSign phishing (webmailsecured.meydla.com)
