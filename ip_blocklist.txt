@@ -78,3 +78,5 @@
 93.184.169.0/24 # KumoMTA phishing subnet (kalmerens.info + cermadi.info)
 185.141.135.33
 185.128.138.182
+124.217.230.111
+147.93.132.25

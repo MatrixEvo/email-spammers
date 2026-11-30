@@ -50,3 +50,7 @@ ashwoodtimber\.co\.uk # Subcontractor agreement phishing landing (tienda.managem
 calmorbit\.top # MySSA.gov payment policy phishing landing
 flat-band-3c4a\.km221060\.workers\.dev # Meta Content Moderation phishing landing
 amazefi\.com
+enterrry-dphru9v6ov3t\.edgeone\.dev # Password Expiry credential phishing landing (2x)
+security-server-stat-8oy5\.bolt\.host # Urgent Quotation credential phishing landing (2x)
+globalitsolutionbd\.com # Account Termination credential phishing landing
+guadalupejrhey\.click # Backscatter spam landing (2x)

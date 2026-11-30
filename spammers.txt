@@ -1163,6 +1163,11 @@ esra@aygunozen\.com # compromised mailbox sending Malay domain-spoof phishing
 presidente@freguesiadeabiul\.pt # compromised mailbox sending Malay domain-spoof phishing
 info@mhsystem\.co\.jp # compromised mailbox sending "13 Messages Are Waiting" phishing
 joseph.davis@tienda\.management # compromised mailbox sending Subcontractor phishing (ashwoodtimber.co.uk)
+hnshenglibang.com # JP health-insurance BiDi + zero-width phishing (H=9.0)
+leavethebbqathome.co.uk # Meta Business Support homoglyph phishing via SES (2x)
+viim.com # unsolicited "XO parts factory" spam (malformed Message-ID)
+support@glcshipping\.com # compromised mailbox sending NEW MAWB.zip->.jse malware (10x)
+admin---@crudenetpartners\.com # compromised mailbox sending SKMB November 2026.zip->.js malware (8x)
 ryadtech\.com\.my
 speed-network\.hk
 webhostbox\.net
