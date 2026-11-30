@@ -1252,3 +1252,4 @@ macroexe\.com # MailWizz training blast spam
 connectpro\.live # MailWizz conference blast spam
 myprintnp\.com # Fake "Account access reinstated" phishing
 n\.meyer@arabella\.com # Compromised mailbox sending WeTransfer phishing
+vermail\.com # Office Teams brand-spoof phishing (officeteams-<rcpt>@vermail.com, 46.8.19.89)

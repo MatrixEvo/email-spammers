@@ -85,3 +85,4 @@
 124.217.248.111 # cPanel self-spoof phishing (ph-million88.com, 41x)
 2.59.218.190 # RAR/.001 JS.DownLoader malware dropper (everliteltd.com / srv170688.hosttoname.com)
 160.250.128.107 # OOXML .docx altChunk RTF Exploit.Rtf.Obfuscated.32 (creolapearson.info)
+46.8.19.89 # Office Teams phishing (vermail.com)
