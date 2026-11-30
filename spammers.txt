@@ -1192,3 +1192,10 @@ speed-network\.hk
 webhostbox\.net
 qhzhusu\.com
 system.com # frequently spoofed in account deactivation phishing
+zktel.com
+zktel.com.cn
+teknitekservices.my
+enapixel.org
+networksolutions.com
+intopanel.com
+caravelpay.app
