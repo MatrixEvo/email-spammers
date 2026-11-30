@@ -1186,7 +1186,9 @@ yndqhr.com # IBKR Support phishing (2x)
 eleyinafe.com # fake HSBC Payment Advice .rar->.vbs malware
 bloodwell.ink # Chinese password-at-risk phishing (H=6.5)
 admin@sbassociates\.org # compromised mailbox sending WeTranfer phishing (workers.dev)
+betainfotech.com # unsolicited mobile app dev cold spam
 ryadtech\.com\.my
 speed-network\.hk
 webhostbox\.net
 qhzhusu\.com
+system.com # frequently spoofed in account deactivation phishing
