@@ -83,3 +83,5 @@
 162.210.172.36 # Forged SRS0 self-spoof phishing (mail.saderrat.com, 411x across 7 PMGs)
 176.224.48.143 # Forged DocuSign phishing (sharefile-*@edocs.com, 13x across 7 PMGs)
 124.217.248.111 # cPanel self-spoof phishing (ph-million88.com, 41x)
+2.59.218.190 # RAR/.001 JS.DownLoader malware dropper (everliteltd.com / srv170688.hosttoname.com)
+160.250.128.107 # OOXML .docx altChunk RTF Exploit.Rtf.Obfuscated.32 (creolapearson.info)

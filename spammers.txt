@@ -1242,3 +1242,13 @@ theeasygeneratorportal\.com # Cold-outreach spam
 ubsinvesments\.com # Fake private investment spam
 meyerlin\.hernandez@minpal\.gob\.ve # Compromised mailbox sending Booking.com allergy phish
 mpadrino@mppt\.gob\.ve # Compromised mailbox sending Booking.com allergy phish
+everliteltd\.com # RAR/.001 JS.DownLoader malware dropper (2.59.218.190)
+test@aparate-reazem\.ro # Compromised mailbox blasting 133x 419 scam (Reply-To grenvillefred@aliyun.com)
+grenvillefred@aliyun\.com # 419 scam Reply-To (test@aparate-reazem.ro, 133x)
+damienfreestyle\.com # Homoglyph Aruba credential phishing
+creolapearson\.info # Chinese PO malware dropper
+velvetexclusive\.com # Fake Wix invoice phishing
+macroexe\.com # MailWizz training blast spam
+connectpro\.live # MailWizz conference blast spam
+myprintnp\.com # Fake "Account access reinstated" phishing
+n\.meyer@arabella\.com # Compromised mailbox sending WeTransfer phishing
