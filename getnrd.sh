@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Atomically sync all 6 PMG blocklists from MatrixEvo/email-spammers into DEST_DIR.
+# Atomically sync all 5 PMG blocklists from MatrixEvo/email-spammers into DEST_DIR.
 # Auto-detects DEST_DIR from this script's own directory (e.g. /ips1/blocklists on PMG),
 # stages downloads in DEST_DIR/.<file>.tmp.$$ for same-filesystem atomic mv -f,
 # busts GitHub CDN cache, and exits non-zero if any file fails.
@@ -16,7 +16,6 @@ readonly -a FILES=(
     "spammers.txt"
     "ip_blocklist.txt"
     "spf_softfail_strict.txt"
-    "backscatter_protection.txt"
     "url_blocklist.txt"
 )
 

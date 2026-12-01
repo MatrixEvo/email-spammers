@@ -1253,3 +1253,29 @@ connectpro\.live # MailWizz conference blast spam
 myprintnp\.com # Fake "Account access reinstated" phishing
 n\.meyer@arabella\.com # Compromised mailbox sending WeTransfer phishing
 vermail\.com # Office Teams brand-spoof phishing (officeteams-<rcpt>@vermail.com, 46.8.19.89)
+sendify-mail\.com # Alibaba Sendify cold-outreach B2B spammer subdomains
+apexdigiitalwealth\.com # WHOIS Data Confirmation credential phishing (13x)
+paulsbonemia\.com # DHL HTML-smuggling credential phishing (11x)
+scaacs\.com # Supmailer Pemberitahuan Sidang phishing/malware (8x)
+birikimcivqta\.com # Archive script dropper malware (5x)
+canopus-mail\.com # PASPORT CREW.rar archive script dropper malware
+isupplier-qatarairways\.com # Qatar Airways vendor typosquat phishing
+hf682\.net # JP Customer Support subdomain phishing wave
+ty178\.net # JP Customer Support subdomain phishing wave
+drt-china\.net # JP Customer Support subdomain phishing wave
+yishuibaoyan\.net # JP Customer Support subdomain phishing wave
+fund4ever\.com # Sdk Ai Mailer affiliate spam (enews*.fund4ever.com)
+partga\.com # Malformed Message-ID bearing spam
+unicode3\.com # Pfizer Team quote phishing
+porathacorp\.com # Docu-sign credential phishing
+ottimocaremics\.com # SOA & Audit report credential phishing
+torviq\.com # Domain-spoof pending messages phishing
+spazzolapizza\.it # DBS Bank token renewal phishing (5x)
+dolcevention\.com # SendBlaster @DESKTOP-* cold training spam
+sightfwd\.com # SendBlaster @DESKTOP-* cold training spam
+snacchaus\.com # SendBlaster @DESKTOP-* cold training spam
+course-nation\.com # SendBlaster @DESKTOP-* cold training spam
+editionation\.com # SendBlaster @DESKTOP-* cold training spam
+dhal-ference\.com # SendBlaster @DESKTOP-* cold training spam
+dripshatch\.com # SendBlaster @DESKTOP-* cold training spam
+goalexecutive\.com # SendBlaster @DESKTOP-* cold training spam

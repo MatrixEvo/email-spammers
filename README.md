@@ -6,7 +6,7 @@ Blocklists synced to Proxmox Mail Gateway nodes from `https://github.com/MatrixE
 
 ## Universal Syntax & Comment Rules
 
-All **6** blocklist files are processed by `sanitize_list_file()` before matching:
+All **5** blocklist files are processed by `sanitize_list_file()` before matching:
 
 - **Full-line comments:** Lines starting with `#` (with or without leading spaces) are ignored.
 - **Inline comments:** Anything from whitespace + `#` to end of line (`entry # reason`) is stripped cleanly.
@@ -95,38 +95,25 @@ All **6** blocklist files are processed by `sanitize_list_file()` before matchin
 
 ---
 
-### 5. `backscatter_protection.txt`
-- **Action:** `VIRUS: backscatter-<domain>` (triggers only on bounce/DSN candidates where the recipient matches `<domain>` and **none** of the listed allowed IPs appear anywhere in the `.eml`).
-- **Format:** `<domain> <ip1> [ip2] [ip3] ...` (space-separated).
-- **Matching mode:** Boundary-safe `@<domain>` match against `To` / `smtp_to`, and boundary-safe IP search in the raw message (e.g., `118.107.238.162` will not falsely match `118.107.238.1620`, and `ipserverone.com` will not match `ipserverone.com.evil.com`).
-- **Valid examples:**
-  ```text
-  # Format: <domain> <ip1> <ip2> ...
-  singmarmarine.com 118.107.238.162
-  ipserverone.com 118.107.202.189 210.5.47.28 43.228.247.186 # primary MX IPs
-  prupartner.com.my 116.0.121.235 210.5.45.244 210.5.45.242
-  ```
-
----
-
-### 6. `url_blocklist.txt`
+### 5. `url_blocklist.txt`
 - **Action:** `VIRUS: manual_url_blocklist`
-- **Matching mode:** Case-insensitive ERE anchored with `^(.+\.)?(entry)$` against **hostnames** extracted from `<a href>` and plain `http(s)://` URLs inside email bodies — so adding `nemaru\.click` automatically blocks `nemaru.click` and all subdomains (`*.nemaru.click`).
-- **Purpose:** Confirmed phishing/malware landing domains (kept separate from `spammers.txt` so legitimate sites blocked only as marketing senders, like `linux.com` or `buzzfeed.com`, don't block emails that merely link to them).
+- **Matching mode:** Case-insensitive ERE:
+  - **Host-only entries** are anchored with `^(.+\.)?(entry)$` against hostnames extracted from `<a href>` and plain `http(s)://` URLs inside email bodies (including unwrapped open-redirects and tracking JWTs).
+  - **Host/path entries** (containing `/`) are anchored with `^(.+\.)?(host)/(path)` against `host/path_and_query`.
+- **Purpose:** Confirmed phishing/malware landing domains and abused SaaS paths (kept separate from `spammers.txt` so legitimate sites blocked only as marketing senders don't block emails that merely link to them).
 - **Valid examples:**
   ```text
   # Confirmed phishing link domains (auto-matches main domain + all subdomains)
   domains\.extenders\.click      # credential phishing (dekwetoydrift.biz)
   nemaru\.click                  # blocks nemaru.click and *.nemaru.click
+  sendgrid\.net/ls/click\?upn=u001\.abc123 # specific abused ESP tracking campaign
   ```
-- **Avoid:**
-  - Including `https://` or URL paths (`/login`) — list **hostnames/domains only**.
 
 ---
 
 ## Syncing Blocklists (`getnrd.sh` & `update.sh`)
 
-`getnrd.sh` auto-detects its own directory (`DEST_DIR`, e.g. `/ips1/blocklists` on PMG), downloads all 6 files with cache-busting to same-filesystem temp files (`.<file>.tmp.$$`), verifies each file is non-empty and not an HTML error page, and atomically swaps via `mv -f`:
+`getnrd.sh` auto-detects its own directory (`DEST_DIR`, e.g. `/ips1/blocklists` on PMG), downloads all 5 files with cache-busting to same-filesystem temp files (`.<file>.tmp.$$`), verifies each file is non-empty and not an HTML error page, and atomically swaps via `mv -f`:
 
 - **Production path on PMG:** `/ips1/blocklists/getnrd.sh` (deploy & run across all 8 PMGs via `./update.sh`)
 - **Source repository:** `https://raw.githubusercontent.com/MatrixEvo/email-spammers/refs/heads/main/`
@@ -134,5 +121,6 @@ All **6** blocklist files are processed by `sanitize_list_file()` before matchin
   - `spammers.txt`
   - `ip_blocklist.txt`
   - `spf_softfail_strict.txt`
-  - `backscatter_protection.txt`
   - `url_blocklist.txt`
+
+> **Note:** Backscatter protection is now automated directly in `pmg-custom-check-feb2025.sh` via live DNS SPF expansion on `SMTP ENVELOPE TO` (`backscatter_protection.txt` is retired).

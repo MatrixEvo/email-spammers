@@ -64,3 +64,8 @@ vsbet-vn\.net # cPanel phishing landing inside monday.com JWT redirect (ph-milli
 llpregister\.in/wpadminin # Credential phishing landing inside google.com/url redirect (hacbl.org)
 spc-sec-dcp35nv\.vercel\.app # Service Desk password expiry phishing landing
 share\.google/ZF5niUaWmb4b76MTF # Booking.com allergy malware/phishing link
+[a-z0-9-]+-star-mail\.qiye\.163\.com # NetEase Lingxi Waimao cold-outreach B2B spam tracker (34x)
+knightson\.su # WHOIS Data Confirmation phishing landing (apexdigiitalwealth.com, 13x)
+picklebrains\.best # WHOIS Data Confirmation phishing landing (apexdigiitalwealth.com, 13x)
+jpsha\.vip # Pemberitahuan Sidang phishing/malware landing (scaacs.com, 8x)
+

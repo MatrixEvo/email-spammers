@@ -661,16 +661,6 @@
       type: 'ip',
       defaultHeader: '# Blocked inbound client IPs and CIDR subnets\n# Format: one IPv4 address or CIDR per line; \'#\' comments (full-line and inline) are supported\n',
     },
-    {
-      name: 'backscatter_protection.txt',
-      mode: 'Domain + Allowed IPs',
-      action: 'VIRUS: backscatter-<domain>',
-      desc: 'Format: <domain> <ip1> [ip2] ... Blocks bounce/DSN mail to @<domain> when none of its allowed IPs appear in the message.',
-      placeholder: 'domain.com 1.2.3.4 5.6.7.8',
-      testPlaceholder: 'Test domain or IP (e.g. ipserverone.com or 183.81.162.53)',
-      type: 'backscatter',
-      defaultHeader: '# Domain and allowed IPs for backscatter protection\n# Format: <domain> <ip1> <ip2> ...\n',
-    },
   ];
 
   const PAGE_SIZE = 100;

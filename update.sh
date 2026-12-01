@@ -5,7 +5,7 @@
 #
 # What it does on all 8 PMGs in parallel (single SSH trip per node):
 #   1. Ensures /ips1/blocklists exists and atomically deploys getnrd.sh (chmod 755, bash -n)
-#   2. Immediately runs /ips1/blocklists/getnrd.sh to pull all 6 blocklists from GitHub
+#   2. Immediately runs /ips1/blocklists/getnrd.sh to pull all 5 blocklists from GitHub
 #   3. Audits root crontab + /etc/cron* (read-only) and reports each node's active cron entry
 #
 # Usage:
@@ -212,10 +212,10 @@ if [[ '${DRY_RUN}' -eq 1 ]]; then
         rsha='MISSING'
     fi
     cnt=0
-    for f in gmail_spammers.txt spammers.txt ip_blocklist.txt spf_softfail_strict.txt backscatter_protection.txt url_blocklist.txt; do
+    for f in gmail_spammers.txt spammers.txt ip_blocklist.txt spf_softfail_strict.txt url_blocklist.txt; do
         [[ -s '${REMOTE_DIR}/'\"\$f\" ]] && cnt=\$((cnt + 1))
     done
-    echo \"__DRY__\${rsha:0:8}|\${cnt}/6 lists\"
+    echo \"__DRY__\${rsha:0:8}|\${cnt}/5 lists\"
     exit 0
 fi
 
@@ -236,6 +236,7 @@ if ! bash -n \"\${tmp}\" 2>/dev/null; then
 fi
 chmod 755 \"\${tmp}\"
 mv -f \"\${tmp}\" '${REMOTE_FILE}'
+rm -f '${REMOTE_DIR}/backscatter_protection.txt'
 
 # 3. Run getnrd.sh immediately unless SKIP_RUN=1
 if [[ '${SKIP_RUN}' -eq 1 ]]; then
@@ -247,7 +248,7 @@ run_out=\$('${REMOTE_FILE}' 2>&1)
 run_rc=\$?
 summary=\$(grep '^Summary:' <<< \"\${run_out}\" | sed 's/^Summary: //; s/ (dir:.*//' || true)
 if [[ \${run_rc} -eq 0 ]]; then
-    echo \"__SYNC__\${summary:-6 updated}\"
+    echo \"__SYNC__\${summary:-5 updated}\"
 else
     err_l=\$(grep '^Error:' <<< \"\${run_out}\" | head -n 1 | tr '|' '/' || echo \"exit \${run_rc}\")
     echo \"__ERR__\${err_l}\"
