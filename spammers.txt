@@ -1281,3 +1281,9 @@ dripshatch\.com # SendBlaster @DESKTOP-* cold training spam
 goalexecutive\.com # SendBlaster @DESKTOP-* cold training spam
 shoppingmac\.com # Thai Revenue Dept tax-audit .zip malware sender
 grovesb1@yahoo\.com # Thai Revenue Dept tax-audit .zip malware Reply-To/receipt collector
+koreahamrner\.com # Roundcube workers.dev credential phishing
+inteliteofcosting\.app # Pending messages credential phishing (webmail-oauth.ctijl.com)
+sinosensors\.com # Recipient-domain IT support spoof phishing
+mgr\.essenciaeditora\.com\.br # Document Desk credential phishing (futurerobotics.top)
+ksglb\.com # Chinese bulk-mailer software spam (6x)
+ggsinfosolutions\.com # Loan Offer scam (scam-vade, 2x)

@@ -69,4 +69,8 @@ knightson\.su # WHOIS Data Confirmation phishing landing (apexdigiitalwealth.com
 picklebrains\.best # WHOIS Data Confirmation phishing landing (apexdigiitalwealth.com, 13x)
 jpsha\.vip # Pemberitahuan Sidang phishing/malware landing (scaacs.com, 8x)
 taxreporti\.com # Thai Revenue Dept tax-audit .zip malware download host
+roundcube-centre\.threebalehomesupply\.workers\.dev # Roundcube credential phishing landing (koreahamrner.com)
+webmail-oauth\.ctijl\.com # Pending messages credential phishing landing (inteliteofcosting.app)
+security-server-stat-o7ag\.bolt\.host # IT support credential phishing landing (sinosensors.com)
+futurerobotics\.top # Document Desk credential phishing landing (mgr.essenciaeditora.com.br)
 
