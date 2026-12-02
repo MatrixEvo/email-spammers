@@ -1279,3 +1279,5 @@ editionation\.com # SendBlaster @DESKTOP-* cold training spam
 dhal-ference\.com # SendBlaster @DESKTOP-* cold training spam
 dripshatch\.com # SendBlaster @DESKTOP-* cold training spam
 goalexecutive\.com # SendBlaster @DESKTOP-* cold training spam
+shoppingmac\.com # Thai Revenue Dept tax-audit .zip malware sender
+grovesb1@yahoo\.com # Thai Revenue Dept tax-audit .zip malware Reply-To/receipt collector

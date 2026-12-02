@@ -68,4 +68,5 @@ share\.google/ZF5niUaWmb4b76MTF # Booking.com allergy malware/phishing link
 knightson\.su # WHOIS Data Confirmation phishing landing (apexdigiitalwealth.com, 13x)
 picklebrains\.best # WHOIS Data Confirmation phishing landing (apexdigiitalwealth.com, 13x)
 jpsha\.vip # Pemberitahuan Sidang phishing/malware landing (scaacs.com, 8x)
+taxreporti\.com # Thai Revenue Dept tax-audit .zip malware download host
 
