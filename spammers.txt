@@ -1258,7 +1258,6 @@ apexdigiitalwealth\.com # WHOIS Data Confirmation credential phishing (13x)
 paulsbonemia\.com # DHL HTML-smuggling credential phishing (11x)
 scaacs\.com # Supmailer Pemberitahuan Sidang phishing/malware (8x)
 birikimcivqta\.com # Archive script dropper malware (5x)
-canopus-mail\.com # PASPORT CREW.rar archive script dropper malware
 isupplier-qatarairways\.com # Qatar Airways vendor typosquat phishing
 hf682\.net # JP Customer Support subdomain phishing wave
 ty178\.net # JP Customer Support subdomain phishing wave
