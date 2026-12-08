@@ -1298,3 +1298,5 @@ agrospices\.biz # Archive script dropper malware (3x)
 digitalbionics\.com # Archive script dropper malware (3x)
 skyverticals\.com # Recipient-domain spoof Account Verification phishing (2x)
 atlasmarketingsupply\.sbs # Archive script dropper malware (2x)
+hb.d.mailin.fr
+hrskillsnetwork.pro
