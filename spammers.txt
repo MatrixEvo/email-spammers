@@ -1309,3 +1309,4 @@ info\.spc\.softonic\.com
 00di8000002kfqgeaa\.sfcustomeremail\.com
 tiktok-for-business\.com
 ads-service\.tiktok\.com
+aimht\.com
