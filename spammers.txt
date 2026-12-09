@@ -1298,5 +1298,14 @@ agrospices\.biz # Archive script dropper malware (3x)
 digitalbionics\.com # Archive script dropper malware (3x)
 skyverticals\.com # Recipient-domain spoof Account Verification phishing (2x)
 atlasmarketingsupply\.sbs # Archive script dropper malware (2x)
-hb.d.mailin.fr
-hrskillsnetwork.pro
+hb.d.mailin\.fr
+hrskillsnetwork\.pro
+xibuyouxia\.com
+niupixi\.net
+anbwxuk\.com
+shulu1893\.com
+malaysia-cleaning-services\.com
+info\.spc\.softonic\.com
+00di8000002kfqgeaa\.sfcustomeremail\.com
+tiktok-for-business\.com
+ads-service\.tiktok\.com
