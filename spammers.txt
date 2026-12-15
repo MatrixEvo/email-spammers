@@ -6,7 +6,6 @@ jinjiabao.net
 nextpathtechnologies.info
 hush.am
 softwaresuggest.com
-jnqzyh.com
 riseflorsolution.com
 hostadvice.com
 willpowersl.com
@@ -1259,6 +1258,7 @@ apexdigiitalwealth\.com # WHOIS Data Confirmation credential phishing (13x)
 paulsbonemia\.com # DHL HTML-smuggling credential phishing (11x)
 scaacs\.com # Supmailer Pemberitahuan Sidang phishing/malware (8x)
 birikimcivqta\.com # Archive script dropper malware (5x)
+canopus-mail\.com # PASPORT CREW.rar archive script dropper malware
 isupplier-qatarairways\.com # Qatar Airways vendor typosquat phishing
 hf682\.net # JP Customer Support subdomain phishing wave
 ty178\.net # JP Customer Support subdomain phishing wave
@@ -1299,6 +1299,22 @@ agrospices\.biz # Archive script dropper malware (3x)
 digitalbionics\.com # Archive script dropper malware (3x)
 skyverticals\.com # Recipient-domain spoof Account Verification phishing (2x)
 atlasmarketingsupply\.sbs # Archive script dropper malware (2x)
+sweettreatshq\.xyz # CN account confirmation phishing wave (19x)
+cipenang\.com # Account Verification credential phishing (11x)
+veraclouds\.com # LOGIN DETAILS credential phishing (9x)
+ym67692\.com # Credential phishing wave (7x)
+makgato\.co\.za # Office scam wave (scam-vade, 6x)
+swedesuccess\.com # Invoice .img-in-ZIP malware dropper (4x)
+a6-items\.asia # Password Expired credential phishing (4x)
+frattin-auto-it\.com # Order Settlements credential phishing (3x)
+globalsimcode\.com # Recipient-domain spoof credential phishing (3x)
+horstherman\.com # December Salary Approval phishing (3x)
+xemayhuyhoang\.vn # IMAP Configuration Error phishing (2x)
+epigonn\.com # Payment confirmation HTML smuggling malware
+beipengshouhao\.com # Proforma Invoice archive script dropper malware
+hnyzylsb\.com # Recipient-domain spoof phishing
+alicloudsrv\.com # Recipient-domain spoof phishing
+jnqzyh.com
 hb.d.mailin\.fr
 hrskillsnetwork\.pro
 xibuyouxia\.com

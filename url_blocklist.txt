@@ -86,4 +86,16 @@ wbebmailly-7824\.netlify\.app # Webmail credential phishing landing (5x)
 mkmotoboysorocaba\.com\.br # Credential phishing landing (5x)
 anewtech-reopens-gjpvf\.itw-epw\.com # NDA Agreement phishing landing (3x)
 treywuei-yuewyueiwo\.pages\.dev # Credential phishing landing (2x)
+43glzrrmc6\.execute-api\.eu-north-1\.amazonaws\.com # Remittance Advice phishing API landing (18x)
+fourconcept\.com # Credential phishing landing (11x)
+awerytueio-ygeuiortwyu\.pages\.dev # LOGIN DETAILS phishing landing (veraclouds.com, 9x)
+r0vqg5l\.bilgrity\.com # Credential phishing landing (4x)
+r0vqg5l\.abraajoltra\.com # Credential phishing landing (3x)
+c8wsjj9wos2xd5c8ws8skadvd58skjs2xdv\.vercel\.app # Credential phishing landing (3x)
+gebrakanman\.kasih-menyala-bos\.online # Credential phishing landing (3x)
+app\.pro-media\.rs # DocuSign spoof phishing landing (komtasa.com)
+iuytgfhjkuytfghjkuiyuguiyhkjukhj\.s3\.us-east-2\.amazonaws\.com # S3 credential phishing landing
+sparkly-outcomes-664401\.framer\.app # Framer credential phishing landing
+6cb-ec9d-bce3\.ink # Credential phishing landing
+bioziatix\.net # Credential phishing landing
 
