@@ -99,4 +99,9 @@ sparkly-outcomes-664401\.framer\.app # Framer credential phishing landing
 6cb-ec9d-bce3\.ink # Credential phishing landing
 bioziatix\.net # Credential phishing landing
 jonasmusings\.com # Fake e-Invoice .zip malware download host (susandelagrange.com)
+t1\.onetopsteel\.bond # Credential phishing landing (11x)
+verify-session\.drive-docs\.online # Drive/docs credential phishing landing (9x)
+security-server-stat-k4u4\.bolt\.host # IT support credential phishing landing (2x)
+bill-rep\.de # Credential phishing landing
+trascolad\.sbs # Credential phishing landing
 
