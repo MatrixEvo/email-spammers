@@ -1344,3 +1344,10 @@ neweastbio\.com # Purchase Order HTML smuggling malware (2x)
 albrico\.it # Password Renewal Expire phishing (2x)
 adascooters\.com # Employee Benefits archive script dropper malware (2x)
 tollh\.biz # Purchase Order HTML smuggling malware (2x)
+otclink\.my
+mikteguh.com.my
+academist.net.my
+pcsbenc.com.my
+viltcenter.com
+hrtraining.asia
+cays-scientific.com
